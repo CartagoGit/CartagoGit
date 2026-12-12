@@ -4,6 +4,29 @@ All notable changes to this project are documented here.
 The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/)
 and the project adheres to [Semantic Versioning](https://semver.org/).
 
+## [1.0.2] - 2026-12-12
+
+### Added
+
+- YamPdf (`CartagoGit/yampdf`) now leads Featured Projects: a project card with
+  repository and documentation docks and a measured evidence card (4,056 commits,
+  78K source lines, 35K test lines, 44% test ratio), generated for every
+  breakpoint. Its logo lives in `assets/projects/yampdf.png`.
+- The cards generator produces the YamPdf featured and evidence cards
+  (`bun run assets:cards`).
+
+### Changed
+
+- Repository counts refreshed: 90 repositories — 69 public and 21 private — 26
+  active.
+
+### Removed
+
+- DelendAI is out of the profile for the time being. Its featured card, evidence
+  card and prose mentions stay in the README source as commented-out blocks with
+  restore notes, so bringing it back is an uncomment away; nothing about it
+  renders while it is out.
+
 ## [1.0.1] - 2026-11-21
 
 ### Added

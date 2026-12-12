@@ -29,6 +29,7 @@ LIGHT_ACCENT = "#1c5ed4"
 # Evidence card data: id, title, commits, source, tests, ratio, icon.
 EVIDENCE = [
     ("delendai", "DelendAI", "17,519 commits", "638K source", "462K tests", "72%", "assets/projects/delendai.svg"),
+    ("yampdf", "YamPdf", "4,056 commits", "78K source", "35K tests", "44%", "assets/projects/yampdf.png"),
     ("tanit", "API Source Tanit", "1,924 commits", "92K source", "78K tests", "85%", "assets/projects/tanit.svg"),
     ("quickmodel", "QuickModel", "550 commits", "49K source", "104K tests", "213%", "assets/projects/quickmodel-rounded.png"),
     ("pcd", "Player Club Dynasty", "294 commits", "37K source", "14K tests", "38%", "assets/brand/godot.svg"),
@@ -40,6 +41,7 @@ EVIDENCE = [
 
 PROJECTS = [
     ("delendai", "DelendAI", "Extensible MCP server core", "62 plugins · CLI · 18 CI gates", "assets/projects/delendai.svg"),
+    ("yampdf", "YamPdf", "Real PDFs from your language", "Rust core · TS · PHP · Python SDKs", "assets/projects/yampdf.png"),
     ("tanit", "API Source Tanit", "Static API discovery", "25 frameworks · 7 formats", "assets/projects/tanit.svg"),
     ("quickmodel", "QuickModel", "TypeScript serialization", "Validation · benchmarks · MCP", "assets/projects/quickmodel-rounded.png"),
     ("keyer", "Keyer", "Published secrets CLI", "Encrypts keys and .env files", "assets/projects/keyer.svg"),

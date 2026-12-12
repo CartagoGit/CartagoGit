@@ -24,6 +24,7 @@ Medido sobre los repositorios publicos, con los tests excluidos de las lineas de
 | Repositorio | Commits | Lineas de codigo | Lineas de test | Ficheros de test | Paquetes |
 | --- | ---: | ---: | ---: | ---: | ---: |
 | DelendAI | 17.484 | 628.712 | 460.854 | 2.709 | 84 |
+| YamPdf | 4.056 | 77.914 | 34.595 | 131 | 4 npm + 1 crate |
 | api-source-tanit | 1.876 | 99.398 | 73.489 | 362 | 53 |
 | quickmodel | 550 | 58.636 | 100.258 | 407 | 1 |
 | player-club-dynasty | 294 | 36.041 | 13.628 | 9 | 2 |
@@ -41,11 +42,18 @@ El perfil publica 26 repositorios visibles. Todos tienen descripcion de una fras
 El orden lo fija Mario por importancia, uso y visibilidad potencial:
 
 1. `DelendAI` — nucleo de servidor MCP y CLI de plugins. Es la pieza con mas profundidad tecnica.
-2. `api-source-tanit` — descubrimiento de API desde codigo fuente. 25 frameworks.
-3. `quickmodel` — libreria de serializacion de modelos TypeScript, publicada en npm.
-4. `DockerNodeBun` — imagen de desarrollo Node + Bun, la mas descargada.
-5. `Keyer` — CLI y libreria publicada en npm para cifrar secretos y `.env`.
-6. `print-cv` — aplicacion Vue/TypeScript con tests de extremo a extremo, desplegada en Pages.
+   Diciembre de 2026: el repositorio esta temporalmente sin publicar. Su tarjeta del README del
+   perfil queda comentada, con la razon anotada dentro del propio comentario, y no queda ninguna
+   mencion visible en el perfil renderizado. Vuelve arriba de la lista cuando se reactive.
+2. `yampdf` — generacion de PDF real desde cualquier lenguaje: nucleo Rust compilado por
+   plataforma, SDKs finos para TS/JS, PHP y Python, merge/split/compose/inspect. 4.056 commits,
+   78K lineas de codigo y 35K de tests medidos en diciembre de 2026.
+   Ocupa el primer hueco del README mientras DelendAI siga sin publicarse.
+3. `api-source-tanit` — descubrimiento de API desde codigo fuente. 25 frameworks.
+4. `quickmodel` — libreria de serializacion de modelos TypeScript, publicada en npm.
+5. `DockerNodeBun` — imagen de desarrollo Node + Bun, la mas descargada.
+6. `Keyer` — CLI y libreria publicada en npm para cifrar secretos y `.env`.
+7. `print-cv` — aplicacion Vue/TypeScript con tests de extremo a extremo, desplegada en Pages.
 
 ### Publicos, no fijados
 
